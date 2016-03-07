@@ -1,4 +1,11 @@
-The tab 'signal table' shows the microcode of the Minimax machine. You can toggle the breakpoint setting for each row by double clicking at the breakpoint column. The label, signals and jump targets can be edited the same way.
+The tab 'signal table' shows the microcode of the Minimax machine.
+
+<p align="center">
+[[images/tab_signaltable.png]]
+</p>
+
+
+You can toggle the breakpoint setting for each row by double clicking at the breakpoint column. The label, signals and jump targets can be edited the same way.
 
 Pressing [[images/btn_row_add.png]] adds a new signal row under the currently selected one or at the end of the table if no row is selected. The selected signal row can be deleted by clicking [[images/btn_row_del.png]]. Using [[images/btn_up.png]] and [[images/btn_down.png]] allows moving of the selected signal row.
 <br><br><br>
