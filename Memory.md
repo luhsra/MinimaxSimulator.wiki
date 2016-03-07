@@ -1,4 +1,10 @@
-The tab 'memory' is used for memory management. The buttons above the actual memory representation are used for navigating through the different pages of the memory. The text field allows jumping to a specific address in memory.
+The tab 'memory' is used for memory management.
+
+<p align="center">
+[[images/tab_memory.png]]
+</p>
+
+The buttons above the actual memory representation are used for navigating through the different pages of the memory. The text field allows jumping to a specific address in memory.
 
 The value of each memory address can be edited by double clicking on the table row according to the wish memory address.
 
