@@ -4,3 +4,4 @@
 * [[ALU operations]]
 * [[Multiplexer connections]]
 * [[Register extensions]]
+* [[Debugger]]
