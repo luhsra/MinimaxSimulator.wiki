@@ -1,3 +1,3 @@
 Welcome to the MinimaxSimulator wiki!
 
-This wiki provides information about how to work with the simulator. Please choose the topic of your interest from the sidebar.
+The documentation and other information about this project can be found at <https://srahub.github.io/MinimaxSimulator/>.
